@@ -1,0 +1,25 @@
+body {
+    background: linear-gradient(135deg, #78B9B5 0%, #065084 100%);
+    min-height: 100vh;
+}
+
+.quote-card {
+    max-width: 600px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.btn-info:hover {
+    background: #065084 !important;
+    border-color: #065084 !important;
+    color: white !important;
+}
+
+.quote {
+    font-style: italic;
+    line-height: 1.6;
+}
+
+.author {
+    font-weight: 600;
+}
